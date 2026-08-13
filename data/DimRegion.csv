@@ -1,0 +1,13 @@
+RegionKey,Region,State,City,Country,Market
+1,North,IL,Chicago,USA,Domestic
+2,North,MI,Detroit,USA,Domestic
+3,North,MN,Minneapolis,USA,Domestic
+4,South,TX,Houston,USA,Domestic
+5,South,GA,Atlanta,USA,Domestic
+6,South,FL,Miami,USA,Domestic
+7,East,NY,New York,USA,Domestic
+8,East,MA,Boston,USA,Domestic
+9,East,PA,Philadelphia,USA,Domestic
+10,West,CA,Los Angeles,USA,Domestic
+11,West,WA,Seattle,USA,Domestic
+12,West,CO,Denver,USA,Domestic

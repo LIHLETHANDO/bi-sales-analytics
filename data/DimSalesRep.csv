@@ -1,0 +1,11 @@
+SalesRepKey,SalesRepID,SalesRepName,Region,HireDate,PerformanceRating,Email
+1,REP-001,Alice Johnson,North,2020-01-19,Below Average,alice.johnson@company.com
+2,REP-002,Bob Smith,South,2021-07-08,Below Average,bob.smith@company.com
+3,REP-003,Charlie Davis,East,2019-07-31,Excellent,charlie.davis@company.com
+4,REP-004,Diana Lee,West,2019-07-03,Average,diana.lee@company.com
+5,REP-005,Evan Brown,North,2022-02-09,Excellent,evan.brown@company.com
+6,REP-006,Fiona White,South,2022-05-07,Average,fiona.white@company.com
+7,REP-007,George Clark,East,2023-11-04,Below Average,george.clark@company.com
+8,REP-008,Hannah Lewis,West,2019-01-26,Average,hannah.lewis@company.com
+9,REP-009,Ian Walker,North,2021-04-27,Below Average,ian.walker@company.com
+10,REP-010,Julia Scott,South,2023-05-15,Excellent,julia.scott@company.com

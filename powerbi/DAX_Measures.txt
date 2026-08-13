@@ -1,0 +1,75 @@
+-- ============================================
+-- DAX_Measures.txt
+-- Reusable DAX measures for Power BI dashboards
+-- Paste these into a "Measure Table" in Power BI
+-- ============================================
+
+-- Core financial measures
+Total Revenue = SUM(FactSales[SalesAmount])
+Total Profit  = SUM(FactSales[Profit])
+Total Cost    = [Total Revenue] - [Total Profit]
+Total Orders  = DISTINCTCOUNT(FactSales[OrderID])
+Total Units   = SUM(FactSales[Quantity])
+
+-- Ratios
+Profit Margin % = DIVIDE([Total Profit], [Total Revenue], 0)
+Avg Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
+Avg Discount %  = AVERAGE(FactSales[Discount])
+
+-- Time intelligence
+Revenue PY = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(DimDate[Date]))
+Profit PY  = CALCULATE([Total Profit], SAMEPERIODLASTYEAR(DimDate[Date]))
+Orders PY  = CALCULATE([Total Orders], SAMEPERIODLASTYEAR(DimDate[Date]))
+
+YoY Revenue % = DIVIDE([Total Revenue] - [Revenue PY], [Revenue PY], 0)
+YoY Profit %  = DIVIDE([Total Profit] - [Profit PY], [Profit PY], 0)
+YoY Orders %  = DIVIDE([Total Orders] - [Orders PY], [Orders PY], 0)
+
+-- YTD measures
+Revenue YTD = TOTALYTD([Total Revenue], DimDate[Date])
+Profit YTD  = TOTALYTD([Total Profit], DimDate[Date])
+Orders YTD  = TOTALYTD([Total Orders], DimDate[Date])
+
+-- QTD measures
+Revenue QTD = TOTALQTD([Total Revenue], DimDate[Date])
+Profit QTD  = TOTALQTD([Total Profit], DimDate[Date])
+
+-- MTD measures
+Revenue MTD = TOTALMTD([Total Revenue], DimDate[Date])
+Profit MTD  = TOTALMTD([Total Profit], DimDate[Date])
+
+-- Running totals
+Revenue Running Total = CALCULATE([Total Revenue], FILTER(ALL(DimDate[Date]), DimDate[Date] <= MAX(DimDate[Date])))
+
+-- Rankings
+Product Rank by Revenue = RANKX(ALL(DimProduct[ProductName]), [Total Revenue], , DESC)
+Customer Rank by Revenue = RANKX(ALL(DimCustomer[CustomerName]), [Total Revenue], , DESC)
+Rep Rank by Revenue = RANKX(ALL(DimSalesRep[SalesRepName]), [Total Revenue], , DESC)
+
+-- Top N filtering helpers
+Top 10 Products = IF([Product Rank by Revenue] <= 10, [Total Revenue], BLANK())
+Top 10 Customers = IF([Customer Rank by Revenue] <= 10, [Total Revenue], BLANK())
+
+-- Segment analysis
+Revenue by Segment = CALCULATE([Total Revenue], ALLEXCEPT(DimCustomer, DimCustomer[Segment]))
+
+-- Category analysis
+Revenue by Category = CALCULATE([Total Revenue], ALLEXCEPT(DimProduct, DimProduct[Category]))
+
+-- Target vs Actual (if target table is imported)
+-- Revenue Target = SUM(Targets[RevenueTarget])
+-- Revenue Variance = [Total Revenue] - [Revenue Target]
+-- Revenue Variance % = DIVIDE([Revenue Variance], [Revenue Target], 0)
+
+-- Cohort-style: first purchase date (advanced)
+First Order Date = MINX(FactSales, RELATED(DimDate[Date]))
+Days Since First Order = DATEDIFF([First Order Date], MAX(DimDate[Date]), DAY)
+
+-- Conditional formatting helpers
+Is Profitable = IF([Profit Margin %] > 0.15, "High", IF([Profit Margin %] > 0, "Medium", "Loss"))
+
+-- Dynamic period label
+Selected Period Label = 
+    "FY " & SELECTEDVALUE(DimDate[FiscalYear], YEAR(TODAY())) & 
+    " | Q" & SELECTEDVALUE(DimDate[Quarter], QUARTER(TODAY())) & 
+    " | " & SELECTEDVALUE(DimDate[MonthName], FORMAT(TODAY(),"MMM"))

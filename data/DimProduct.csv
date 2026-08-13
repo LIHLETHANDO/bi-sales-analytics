@@ -1,0 +1,46 @@
+ProductKey,ProductID,ProductName,Category,SubCategory,UnitCost,UnitPrice,Supplier
+1,PROD-0001,Laptop A,Technology,Laptop,400,899,FurniWorld
+2,PROD-0002,Laptop B,Technology,Laptop,400,899,GlobalSupply
+3,PROD-0003,Laptop C,Technology,Laptop,400,899,OfficeMax
+4,PROD-0004,Desktop A,Technology,Desktop,350,799,TechCorp
+5,PROD-0005,Desktop B,Technology,Desktop,350,799,FurniWorld
+6,PROD-0006,Desktop C,Technology,Desktop,350,799,TechCorp
+7,PROD-0007,Tablet A,Technology,Tablet,200,499,TechCorp
+8,PROD-0008,Tablet B,Technology,Tablet,200,499,GlobalSupply
+9,PROD-0009,Tablet C,Technology,Tablet,200,499,OfficeMax
+10,PROD-0010,Monitor A,Technology,Monitor,150,349,TechCorp
+11,PROD-0011,Monitor B,Technology,Monitor,150,349,FurniWorld
+12,PROD-0012,Monitor C,Technology,Monitor,150,349,GlobalSupply
+13,PROD-0013,Keyboard A,Technology,Keyboard,20,79,FurniWorld
+14,PROD-0014,Keyboard B,Technology,Keyboard,20,79,TechCorp
+15,PROD-0015,Keyboard C,Technology,Keyboard,20,79,FurniWorld
+16,PROD-0016,Paper A,Office Supplies,Paper,5,20,GlobalSupply
+17,PROD-0017,Paper B,Office Supplies,Paper,5,20,GlobalSupply
+18,PROD-0018,Paper C,Office Supplies,Paper,5,20,OfficeMax
+19,PROD-0019,Binder A,Office Supplies,Binder,3,15,FurniWorld
+20,PROD-0020,Binder B,Office Supplies,Binder,3,15,GlobalSupply
+21,PROD-0021,Binder C,Office Supplies,Binder,3,15,GlobalSupply
+22,PROD-0022,Pen Set A,Office Supplies,Pen Set,2,12,OfficeMax
+23,PROD-0023,Pen Set B,Office Supplies,Pen Set,2,12,GlobalSupply
+24,PROD-0024,Pen Set C,Office Supplies,Pen Set,2,12,TechCorp
+25,PROD-0025,Desk Lamp A,Office Supplies,Desk Lamp,25,65,FurniWorld
+26,PROD-0026,Desk Lamp B,Office Supplies,Desk Lamp,25,65,OfficeMax
+27,PROD-0027,Desk Lamp C,Office Supplies,Desk Lamp,25,65,TechCorp
+28,PROD-0028,Chair A,Office Supplies,Chair,80,199,TechCorp
+29,PROD-0029,Chair B,Office Supplies,Chair,80,199,FurniWorld
+30,PROD-0030,Chair C,Office Supplies,Chair,80,199,OfficeMax
+31,PROD-0031,Desk A,Furniture,Desk,150,450,GlobalSupply
+32,PROD-0032,Desk B,Furniture,Desk,150,450,OfficeMax
+33,PROD-0033,Desk C,Furniture,Desk,150,450,GlobalSupply
+34,PROD-0034,Bookshelf A,Furniture,Bookshelf,80,249,FurniWorld
+35,PROD-0035,Bookshelf B,Furniture,Bookshelf,80,249,FurniWorld
+36,PROD-0036,Bookshelf C,Furniture,Bookshelf,80,249,TechCorp
+37,PROD-0037,Cabinet A,Furniture,Cabinet,120,350,TechCorp
+38,PROD-0038,Cabinet B,Furniture,Cabinet,120,350,TechCorp
+39,PROD-0039,Cabinet C,Furniture,Cabinet,120,350,FurniWorld
+40,PROD-0040,Sofa A,Furniture,Sofa,300,899,GlobalSupply
+41,PROD-0041,Sofa B,Furniture,Sofa,300,899,FurniWorld
+42,PROD-0042,Sofa C,Furniture,Sofa,300,899,FurniWorld
+43,PROD-0043,Table A,Furniture,Table,200,599,TechCorp
+44,PROD-0044,Table B,Furniture,Table,200,599,OfficeMax
+45,PROD-0045,Table C,Furniture,Table,200,599,TechCorp

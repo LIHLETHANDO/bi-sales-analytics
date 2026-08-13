@@ -1,0 +1,501 @@
+CustomerKey,CustomerID,CustomerName,Segment,City,State,Region,Country,JoinDate
+1,CUST-0001,Lisa Rodriguez,Consumer,Chicago,IL,North,USA,2021-04-02
+2,CUST-0002,Patricia Moore,Consumer,Miami,FL,South,USA,2023-04-24
+3,CUST-0003,James Williams,Consumer,Los Angeles,CA,West,USA,2021-04-21
+4,CUST-0004,Michael Moore,Corporate,Minneapolis,MN,North,USA,2021-03-27
+5,CUST-0005,William Smith,Consumer,Denver,CO,West,USA,2023-11-30
+6,CUST-0006,William Jones,Consumer,Seattle,WA,West,USA,2021-11-20
+7,CUST-0007,Richard Brown,Corporate,Chicago,IL,North,USA,2021-12-05
+8,CUST-0008,Lisa Anderson,Home Office,New York,NY,East,USA,2020-09-12
+9,CUST-0009,Sarah Martinez,Home Office,Los Angeles,CA,West,USA,2023-06-20
+10,CUST-0010,Michael Williams,Consumer,Philadelphia,PA,East,USA,2023-09-16
+11,CUST-0011,John Davis,Consumer,Atlanta,GA,South,USA,2022-02-17
+12,CUST-0012,Christopher Lopez,Consumer,Boston,MA,East,USA,2022-01-28
+13,CUST-0013,Nancy Rodriguez,Home Office,New York,NY,East,USA,2023-10-31
+14,CUST-0014,Christopher Garcia,Home Office,Minneapolis,MN,North,USA,2024-02-02
+15,CUST-0015,Joseph Gonzalez,Corporate,Houston,TX,South,USA,2023-08-03
+16,CUST-0016,David Johnson,Consumer,Miami,FL,South,USA,2020-03-06
+17,CUST-0017,William Williams,Consumer,Boston,MA,East,USA,2023-03-07
+18,CUST-0018,Christopher Thomas,Corporate,New York,NY,East,USA,2023-08-09
+19,CUST-0019,William Jones,Consumer,Los Angeles,CA,West,USA,2023-02-23
+20,CUST-0020,Charles Wilson,Home Office,Philadelphia,PA,East,USA,2022-03-28
+21,CUST-0021,Robert Taylor,Corporate,New York,NY,East,USA,2020-07-05
+22,CUST-0022,Robert Garcia,Home Office,Chicago,IL,North,USA,2022-05-14
+23,CUST-0023,Richard Martin,Corporate,Detroit,MI,North,USA,2022-12-19
+24,CUST-0024,Betty Smith,Home Office,Philadelphia,PA,East,USA,2024-01-16
+25,CUST-0025,Mark Moore,Corporate,Minneapolis,MN,North,USA,2023-08-05
+26,CUST-0026,Elizabeth Wilson,Consumer,New York,NY,East,USA,2022-07-18
+27,CUST-0027,Mark Rodriguez,Home Office,Minneapolis,MN,North,USA,2020-12-31
+28,CUST-0028,Elizabeth Taylor,Home Office,Minneapolis,MN,North,USA,2021-02-11
+29,CUST-0029,Matthew Garcia,Home Office,Atlanta,GA,South,USA,2022-12-22
+30,CUST-0030,David Thomas,Consumer,Minneapolis,MN,North,USA,2020-08-17
+31,CUST-0031,Linda Johnson,Consumer,Boston,MA,East,USA,2023-03-07
+32,CUST-0032,Lisa Thomas,Consumer,Chicago,IL,North,USA,2022-12-26
+33,CUST-0033,Nancy Thomas,Home Office,Houston,TX,South,USA,2020-12-04
+34,CUST-0034,Betty Martin,Corporate,Philadelphia,PA,East,USA,2021-03-09
+35,CUST-0035,Elizabeth Gonzalez,Home Office,Miami,FL,South,USA,2023-08-23
+36,CUST-0036,Mark Taylor,Corporate,Boston,MA,East,USA,2020-09-04
+37,CUST-0037,John Hernandez,Consumer,Houston,TX,South,USA,2023-04-19
+38,CUST-0038,Linda Smith,Consumer,Miami,FL,South,USA,2023-12-20
+39,CUST-0039,John Johnson,Corporate,Chicago,IL,North,USA,2020-05-25
+40,CUST-0040,Nancy Thomas,Consumer,Atlanta,GA,South,USA,2023-01-09
+41,CUST-0041,Sandra Jackson,Home Office,Miami,FL,South,USA,2022-08-26
+42,CUST-0042,Margaret Wilson,Consumer,Atlanta,GA,South,USA,2020-07-12
+43,CUST-0043,Susan Lopez,Corporate,Minneapolis,MN,North,USA,2022-04-21
+44,CUST-0044,Mary Brown,Consumer,Denver,CO,West,USA,2022-04-04
+45,CUST-0045,Linda Miller,Consumer,New York,NY,East,USA,2023-01-03
+46,CUST-0046,Susan Garcia,Corporate,Los Angeles,CA,West,USA,2022-08-05
+47,CUST-0047,Joseph Moore,Consumer,Houston,TX,South,USA,2020-04-13
+48,CUST-0048,Sandra Davis,Consumer,Chicago,IL,North,USA,2022-04-12
+49,CUST-0049,Michael Gonzalez,Consumer,Seattle,WA,West,USA,2020-12-03
+50,CUST-0050,Richard Rodriguez,Corporate,Los Angeles,CA,West,USA,2021-08-07
+51,CUST-0051,Lisa Moore,Home Office,Denver,CO,West,USA,2024-01-11
+52,CUST-0052,Michael Martinez,Consumer,Los Angeles,CA,West,USA,2020-04-29
+53,CUST-0053,David Johnson,Consumer,Minneapolis,MN,North,USA,2023-04-11
+54,CUST-0054,Sandra Taylor,Consumer,Denver,CO,West,USA,2020-04-26
+55,CUST-0055,John Martin,Consumer,Chicago,IL,North,USA,2023-10-14
+56,CUST-0056,Patricia Jackson,Consumer,Atlanta,GA,South,USA,2023-03-31
+57,CUST-0057,John Wilson,Home Office,Minneapolis,MN,North,USA,2023-04-10
+58,CUST-0058,Michael Hernandez,Consumer,Boston,MA,East,USA,2021-06-27
+59,CUST-0059,Nancy Martinez,Corporate,Los Angeles,CA,West,USA,2021-10-09
+60,CUST-0060,Joseph Martin,Home Office,Chicago,IL,North,USA,2020-07-23
+61,CUST-0061,Michael Taylor,Corporate,Minneapolis,MN,North,USA,2020-09-28
+62,CUST-0062,Mark Davis,Corporate,New York,NY,East,USA,2021-08-06
+63,CUST-0063,Anthony Moore,Home Office,Atlanta,GA,South,USA,2021-09-11
+64,CUST-0064,Anthony Moore,Corporate,Minneapolis,MN,North,USA,2023-09-20
+65,CUST-0065,William Brown,Consumer,Chicago,IL,North,USA,2023-02-07
+66,CUST-0066,Elizabeth Martin,Consumer,Atlanta,GA,South,USA,2024-01-09
+67,CUST-0067,Nancy Rodriguez,Home Office,New York,NY,East,USA,2022-09-27
+68,CUST-0068,John Wilson,Corporate,New York,NY,East,USA,2020-03-31
+69,CUST-0069,Matthew Jones,Home Office,Detroit,MI,North,USA,2021-06-20
+70,CUST-0070,Joseph Moore,Home Office,Miami,FL,South,USA,2022-05-25
+71,CUST-0071,John Jones,Home Office,Chicago,IL,North,USA,2020-03-14
+72,CUST-0072,Sarah Jones,Corporate,Philadelphia,PA,East,USA,2020-09-18
+73,CUST-0073,Barbara Johnson,Corporate,Detroit,MI,North,USA,2021-03-06
+74,CUST-0074,Patricia Lopez,Home Office,Miami,FL,South,USA,2022-04-12
+75,CUST-0075,Betty Garcia,Consumer,Houston,TX,South,USA,2022-04-24
+76,CUST-0076,Lisa Hernandez,Corporate,Chicago,IL,North,USA,2023-10-03
+77,CUST-0077,Jennifer Brown,Corporate,Atlanta,GA,South,USA,2020-03-20
+78,CUST-0078,Michael Anderson,Corporate,Los Angeles,CA,West,USA,2021-09-17
+79,CUST-0079,James Miller,Corporate,Houston,TX,South,USA,2021-11-03
+80,CUST-0080,Matthew Rodriguez,Corporate,New York,NY,East,USA,2023-08-06
+81,CUST-0081,Anthony Moore,Corporate,Denver,CO,West,USA,2020-02-26
+82,CUST-0082,Jennifer Jackson,Corporate,Detroit,MI,North,USA,2020-03-19
+83,CUST-0083,Susan Lopez,Home Office,Minneapolis,MN,North,USA,2021-10-04
+84,CUST-0084,Thomas Brown,Corporate,Denver,CO,West,USA,2023-03-26
+85,CUST-0085,Mary Wilson,Consumer,Atlanta,GA,South,USA,2022-11-30
+86,CUST-0086,Susan Williams,Home Office,Atlanta,GA,South,USA,2021-11-07
+87,CUST-0087,Betty Brown,Home Office,Philadelphia,PA,East,USA,2021-09-07
+88,CUST-0088,Susan Hernandez,Corporate,Philadelphia,PA,East,USA,2023-11-28
+89,CUST-0089,Robert Miller,Corporate,Philadelphia,PA,East,USA,2023-09-23
+90,CUST-0090,Lisa Garcia,Home Office,Denver,CO,West,USA,2023-03-11
+91,CUST-0091,Sarah Smith,Corporate,Boston,MA,East,USA,2021-08-10
+92,CUST-0092,Margaret Jackson,Home Office,Atlanta,GA,South,USA,2023-09-02
+93,CUST-0093,Joseph Anderson,Home Office,Boston,MA,East,USA,2021-03-13
+94,CUST-0094,Jennifer Williams,Corporate,Denver,CO,West,USA,2022-11-21
+95,CUST-0095,Anthony Davis,Home Office,New York,NY,East,USA,2021-09-27
+96,CUST-0096,Robert Smith,Consumer,Houston,TX,South,USA,2021-05-16
+97,CUST-0097,Betty Williams,Corporate,Denver,CO,West,USA,2022-04-28
+98,CUST-0098,Daniel Gonzalez,Corporate,Miami,FL,South,USA,2022-03-29
+99,CUST-0099,Christopher Smith,Consumer,Houston,TX,South,USA,2022-05-20
+100,CUST-0100,Margaret Taylor,Corporate,Houston,TX,South,USA,2020-04-12
+101,CUST-0101,Joseph Jones,Corporate,Houston,TX,South,USA,2023-09-29
+102,CUST-0102,Karen Taylor,Corporate,Boston,MA,East,USA,2023-01-27
+103,CUST-0103,Lisa Thomas,Corporate,Los Angeles,CA,West,USA,2021-06-14
+104,CUST-0104,William Taylor,Corporate,Miami,FL,South,USA,2023-07-07
+105,CUST-0105,Joseph Williams,Home Office,Atlanta,GA,South,USA,2021-08-08
+106,CUST-0106,David Hernandez,Home Office,Atlanta,GA,South,USA,2020-06-14
+107,CUST-0107,Linda Gonzalez,Home Office,Houston,TX,South,USA,2020-11-08
+108,CUST-0108,Susan Wilson,Corporate,Houston,TX,South,USA,2023-01-16
+109,CUST-0109,Mary Miller,Corporate,Seattle,WA,West,USA,2022-03-08
+110,CUST-0110,Richard Thomas,Consumer,Minneapolis,MN,North,USA,2021-12-21
+111,CUST-0111,Betty Wilson,Home Office,Boston,MA,East,USA,2023-01-23
+112,CUST-0112,Linda Rodriguez,Corporate,Atlanta,GA,South,USA,2022-09-21
+113,CUST-0113,David Gonzalez,Home Office,Detroit,MI,North,USA,2020-12-04
+114,CUST-0114,Karen Moore,Consumer,Los Angeles,CA,West,USA,2022-03-17
+115,CUST-0115,Christopher Wilson,Consumer,Chicago,IL,North,USA,2022-08-03
+116,CUST-0116,William Gonzalez,Corporate,Houston,TX,South,USA,2021-03-09
+117,CUST-0117,David Gonzalez,Corporate,Seattle,WA,West,USA,2022-05-13
+118,CUST-0118,Jessica Smith,Home Office,New York,NY,East,USA,2023-01-09
+119,CUST-0119,Linda Williams,Home Office,Detroit,MI,North,USA,2020-03-23
+120,CUST-0120,Michael Smith,Home Office,Chicago,IL,North,USA,2020-11-08
+121,CUST-0121,Jessica Brown,Home Office,Houston,TX,South,USA,2021-03-22
+122,CUST-0122,William Lopez,Consumer,Denver,CO,West,USA,2023-05-25
+123,CUST-0123,Elizabeth Brown,Home Office,Chicago,IL,North,USA,2020-02-22
+124,CUST-0124,Nancy Gonzalez,Corporate,Philadelphia,PA,East,USA,2024-01-04
+125,CUST-0125,Charles Davis,Consumer,Houston,TX,South,USA,2023-11-28
+126,CUST-0126,Karen Brown,Home Office,Philadelphia,PA,East,USA,2020-03-25
+127,CUST-0127,Susan Lopez,Consumer,Philadelphia,PA,East,USA,2022-11-02
+128,CUST-0128,Betty Wilson,Corporate,New York,NY,East,USA,2020-08-04
+129,CUST-0129,Christopher Anderson,Home Office,Seattle,WA,West,USA,2020-11-09
+130,CUST-0130,Lisa Taylor,Home Office,Los Angeles,CA,West,USA,2021-07-07
+131,CUST-0131,Susan Jackson,Corporate,Seattle,WA,West,USA,2021-10-22
+132,CUST-0132,William Anderson,Consumer,Houston,TX,South,USA,2022-08-09
+133,CUST-0133,James Thomas,Corporate,Seattle,WA,West,USA,2021-01-07
+134,CUST-0134,Barbara Rodriguez,Corporate,Los Angeles,CA,West,USA,2021-07-26
+135,CUST-0135,James Taylor,Consumer,Philadelphia,PA,East,USA,2020-06-24
+136,CUST-0136,Susan Thomas,Home Office,Miami,FL,South,USA,2021-05-07
+137,CUST-0137,Daniel Thomas,Corporate,Denver,CO,West,USA,2020-02-05
+138,CUST-0138,Linda Gonzalez,Home Office,Detroit,MI,North,USA,2021-05-13
+139,CUST-0139,Charles Lopez,Corporate,Philadelphia,PA,East,USA,2023-02-07
+140,CUST-0140,Lisa Moore,Corporate,Boston,MA,East,USA,2021-12-21
+141,CUST-0141,Elizabeth Rodriguez,Consumer,Seattle,WA,West,USA,2020-09-04
+142,CUST-0142,Patricia Moore,Home Office,Atlanta,GA,South,USA,2021-01-14
+143,CUST-0143,Lisa Thomas,Corporate,Houston,TX,South,USA,2024-01-23
+144,CUST-0144,Anthony Miller,Corporate,New York,NY,East,USA,2021-04-10
+145,CUST-0145,Elizabeth Smith,Home Office,New York,NY,East,USA,2022-12-29
+146,CUST-0146,Mary Johnson,Home Office,Atlanta,GA,South,USA,2021-08-21
+147,CUST-0147,Betty Thomas,Consumer,Miami,FL,South,USA,2020-01-26
+148,CUST-0148,Jessica Anderson,Corporate,Boston,MA,East,USA,2021-01-12
+149,CUST-0149,Betty Thomas,Consumer,Detroit,MI,North,USA,2020-05-13
+150,CUST-0150,John Jackson,Home Office,Seattle,WA,West,USA,2023-11-06
+151,CUST-0151,Robert Jackson,Corporate,Chicago,IL,North,USA,2020-06-23
+152,CUST-0152,Sarah Wilson,Home Office,Houston,TX,South,USA,2023-05-05
+153,CUST-0153,Richard Anderson,Corporate,Miami,FL,South,USA,2021-08-31
+154,CUST-0154,Charles Martin,Consumer,Seattle,WA,West,USA,2023-06-02
+155,CUST-0155,Christopher Miller,Corporate,Chicago,IL,North,USA,2023-09-14
+156,CUST-0156,Linda Garcia,Home Office,Chicago,IL,North,USA,2020-06-02
+157,CUST-0157,Susan Anderson,Home Office,Houston,TX,South,USA,2023-05-01
+158,CUST-0158,Mary Davis,Corporate,Seattle,WA,West,USA,2023-12-18
+159,CUST-0159,Betty Anderson,Consumer,Philadelphia,PA,East,USA,2023-11-08
+160,CUST-0160,Margaret Jackson,Home Office,Atlanta,GA,South,USA,2021-02-09
+161,CUST-0161,Sarah Davis,Home Office,Los Angeles,CA,West,USA,2020-11-01
+162,CUST-0162,John Johnson,Consumer,New York,NY,East,USA,2021-09-21
+163,CUST-0163,Patricia Anderson,Home Office,Boston,MA,East,USA,2021-09-14
+164,CUST-0164,Thomas Moore,Corporate,Seattle,WA,West,USA,2022-06-15
+165,CUST-0165,Mary Wilson,Home Office,Minneapolis,MN,North,USA,2021-10-22
+166,CUST-0166,John Davis,Home Office,New York,NY,East,USA,2023-03-24
+167,CUST-0167,Anthony Rodriguez,Home Office,Minneapolis,MN,North,USA,2020-03-23
+168,CUST-0168,Thomas Anderson,Corporate,Atlanta,GA,South,USA,2021-01-06
+169,CUST-0169,Anthony Thomas,Consumer,Denver,CO,West,USA,2022-08-20
+170,CUST-0170,David Hernandez,Home Office,Boston,MA,East,USA,2020-08-02
+171,CUST-0171,Susan Thomas,Corporate,Atlanta,GA,South,USA,2023-09-18
+172,CUST-0172,Mary Anderson,Consumer,Denver,CO,West,USA,2021-10-06
+173,CUST-0173,Patricia Gonzalez,Home Office,Boston,MA,East,USA,2020-01-03
+174,CUST-0174,Mary Miller,Home Office,Seattle,WA,West,USA,2022-01-10
+175,CUST-0175,Joseph Johnson,Consumer,Denver,CO,West,USA,2021-06-30
+176,CUST-0176,Joseph Thomas,Consumer,Atlanta,GA,South,USA,2020-02-29
+177,CUST-0177,Jennifer Martinez,Home Office,Miami,FL,South,USA,2020-01-29
+178,CUST-0178,Linda Brown,Corporate,Los Angeles,CA,West,USA,2020-08-28
+179,CUST-0179,Sandra Martinez,Home Office,Atlanta,GA,South,USA,2023-12-15
+180,CUST-0180,Anthony Thomas,Corporate,Boston,MA,East,USA,2021-05-14
+181,CUST-0181,Robert Gonzalez,Consumer,Denver,CO,West,USA,2023-05-12
+182,CUST-0182,William Wilson,Corporate,Houston,TX,South,USA,2022-11-05
+183,CUST-0183,Elizabeth Martinez,Home Office,New York,NY,East,USA,2023-04-02
+184,CUST-0184,Joseph Moore,Corporate,Los Angeles,CA,West,USA,2021-12-07
+185,CUST-0185,Matthew Moore,Corporate,Philadelphia,PA,East,USA,2022-07-21
+186,CUST-0186,Daniel Davis,Home Office,New York,NY,East,USA,2022-02-23
+187,CUST-0187,Mary Hernandez,Home Office,Atlanta,GA,South,USA,2022-08-26
+188,CUST-0188,Nancy Jones,Corporate,Seattle,WA,West,USA,2020-03-16
+189,CUST-0189,Charles Hernandez,Consumer,Miami,FL,South,USA,2022-06-20
+190,CUST-0190,Sandra Anderson,Consumer,Minneapolis,MN,North,USA,2024-01-19
+191,CUST-0191,Betty Jones,Consumer,Atlanta,GA,South,USA,2022-08-19
+192,CUST-0192,Karen Gonzalez,Home Office,Boston,MA,East,USA,2020-06-13
+193,CUST-0193,Betty Moore,Corporate,Philadelphia,PA,East,USA,2021-10-10
+194,CUST-0194,Mary Martin,Consumer,Denver,CO,West,USA,2021-04-25
+195,CUST-0195,Lisa Williams,Corporate,New York,NY,East,USA,2020-07-20
+196,CUST-0196,Jennifer Martinez,Consumer,Detroit,MI,North,USA,2020-04-04
+197,CUST-0197,Elizabeth Lopez,Corporate,New York,NY,East,USA,2022-06-01
+198,CUST-0198,Thomas Wilson,Home Office,Houston,TX,South,USA,2023-10-28
+199,CUST-0199,Jennifer Williams,Home Office,Houston,TX,South,USA,2022-02-22
+200,CUST-0200,Sandra Jackson,Consumer,Atlanta,GA,South,USA,2021-04-20
+201,CUST-0201,William Anderson,Corporate,Denver,CO,West,USA,2023-09-27
+202,CUST-0202,Mark Martinez,Home Office,Detroit,MI,North,USA,2023-01-24
+203,CUST-0203,Joseph Lopez,Home Office,Houston,TX,South,USA,2021-09-04
+204,CUST-0204,William Anderson,Corporate,Denver,CO,West,USA,2021-02-11
+205,CUST-0205,Patricia Davis,Corporate,Seattle,WA,West,USA,2023-03-17
+206,CUST-0206,Elizabeth Martinez,Consumer,Philadelphia,PA,East,USA,2023-09-10
+207,CUST-0207,James Jackson,Home Office,Seattle,WA,West,USA,2020-04-10
+208,CUST-0208,Matthew Davis,Home Office,Seattle,WA,West,USA,2021-12-22
+209,CUST-0209,Michael Martin,Corporate,Miami,FL,South,USA,2023-10-20
+210,CUST-0210,Patricia Johnson,Corporate,Miami,FL,South,USA,2022-06-21
+211,CUST-0211,Barbara Jones,Consumer,Minneapolis,MN,North,USA,2021-08-27
+212,CUST-0212,Susan Garcia,Consumer,Philadelphia,PA,East,USA,2020-09-27
+213,CUST-0213,Thomas Rodriguez,Consumer,Philadelphia,PA,East,USA,2021-06-10
+214,CUST-0214,Lisa Hernandez,Consumer,Seattle,WA,West,USA,2022-08-17
+215,CUST-0215,Matthew Davis,Home Office,Chicago,IL,North,USA,2024-01-23
+216,CUST-0216,Barbara Williams,Corporate,Denver,CO,West,USA,2020-01-29
+217,CUST-0217,Patricia Anderson,Corporate,Philadelphia,PA,East,USA,2023-10-09
+218,CUST-0218,Richard Lopez,Consumer,Philadelphia,PA,East,USA,2023-10-14
+219,CUST-0219,James Martin,Home Office,Atlanta,GA,South,USA,2021-11-02
+220,CUST-0220,John Anderson,Home Office,Miami,FL,South,USA,2021-09-10
+221,CUST-0221,Robert Johnson,Consumer,Los Angeles,CA,West,USA,2021-09-15
+222,CUST-0222,Patricia Davis,Home Office,Los Angeles,CA,West,USA,2020-10-04
+223,CUST-0223,Barbara Moore,Corporate,Seattle,WA,West,USA,2023-04-17
+224,CUST-0224,Christopher Brown,Corporate,Atlanta,GA,South,USA,2023-06-14
+225,CUST-0225,Mary Lopez,Consumer,Seattle,WA,West,USA,2022-06-27
+226,CUST-0226,Betty Lopez,Consumer,Los Angeles,CA,West,USA,2023-11-05
+227,CUST-0227,Mark Lopez,Consumer,Philadelphia,PA,East,USA,2022-03-26
+228,CUST-0228,Patricia Anderson,Consumer,New York,NY,East,USA,2023-09-19
+229,CUST-0229,Christopher Martin,Consumer,Miami,FL,South,USA,2020-04-13
+230,CUST-0230,Robert Jackson,Consumer,New York,NY,East,USA,2020-05-20
+231,CUST-0231,Michael Davis,Corporate,Miami,FL,South,USA,2020-10-29
+232,CUST-0232,Betty Jones,Consumer,Detroit,MI,North,USA,2023-01-11
+233,CUST-0233,Patricia Smith,Consumer,New York,NY,East,USA,2020-01-31
+234,CUST-0234,Charles Hernandez,Consumer,New York,NY,East,USA,2020-12-22
+235,CUST-0235,Robert Wilson,Home Office,New York,NY,East,USA,2020-08-20
+236,CUST-0236,Joseph Lopez,Home Office,Detroit,MI,North,USA,2023-04-30
+237,CUST-0237,Thomas Davis,Home Office,Detroit,MI,North,USA,2020-03-29
+238,CUST-0238,Christopher Smith,Consumer,Boston,MA,East,USA,2022-09-07
+239,CUST-0239,Nancy Brown,Corporate,Seattle,WA,West,USA,2023-12-29
+240,CUST-0240,Mark Williams,Corporate,Los Angeles,CA,West,USA,2023-05-30
+241,CUST-0241,Robert Rodriguez,Home Office,Houston,TX,South,USA,2023-07-20
+242,CUST-0242,Karen Taylor,Corporate,Boston,MA,East,USA,2022-07-18
+243,CUST-0243,Margaret Brown,Home Office,Los Angeles,CA,West,USA,2023-08-26
+244,CUST-0244,Joseph Davis,Corporate,Atlanta,GA,South,USA,2021-11-25
+245,CUST-0245,Susan Brown,Corporate,Seattle,WA,West,USA,2022-05-24
+246,CUST-0246,William Lopez,Consumer,Philadelphia,PA,East,USA,2023-11-07
+247,CUST-0247,John Williams,Consumer,Los Angeles,CA,West,USA,2022-06-03
+248,CUST-0248,Lisa Lopez,Consumer,Minneapolis,MN,North,USA,2023-02-13
+249,CUST-0249,Sarah Moore,Corporate,Minneapolis,MN,North,USA,2023-10-04
+250,CUST-0250,Barbara Wilson,Home Office,Detroit,MI,North,USA,2020-04-15
+251,CUST-0251,Elizabeth Lopez,Consumer,Philadelphia,PA,East,USA,2023-03-29
+252,CUST-0252,Nancy Thomas,Consumer,Houston,TX,South,USA,2020-08-09
+253,CUST-0253,Barbara Brown,Corporate,Philadelphia,PA,East,USA,2023-03-21
+254,CUST-0254,Betty Moore,Home Office,Atlanta,GA,South,USA,2023-06-10
+255,CUST-0255,Sandra Rodriguez,Consumer,Minneapolis,MN,North,USA,2021-01-04
+256,CUST-0256,Matthew Martinez,Corporate,Philadelphia,PA,East,USA,2021-12-19
+257,CUST-0257,Betty Jones,Home Office,Chicago,IL,North,USA,2023-09-08
+258,CUST-0258,Robert Smith,Consumer,Los Angeles,CA,West,USA,2022-12-22
+259,CUST-0259,Susan Anderson,Corporate,Atlanta,GA,South,USA,2020-11-18
+260,CUST-0260,Lisa Hernandez,Home Office,Boston,MA,East,USA,2023-05-06
+261,CUST-0261,Robert Garcia,Home Office,Chicago,IL,North,USA,2020-04-11
+262,CUST-0262,Joseph Wilson,Corporate,Detroit,MI,North,USA,2023-05-28
+263,CUST-0263,William Miller,Home Office,Seattle,WA,West,USA,2020-08-21
+264,CUST-0264,Patricia Martinez,Home Office,Boston,MA,East,USA,2023-10-21
+265,CUST-0265,Nancy Martinez,Consumer,Denver,CO,West,USA,2021-03-27
+266,CUST-0266,Mary Smith,Consumer,Denver,CO,West,USA,2021-09-09
+267,CUST-0267,Matthew Rodriguez,Corporate,Houston,TX,South,USA,2021-11-02
+268,CUST-0268,Jessica Wilson,Consumer,Chicago,IL,North,USA,2020-09-21
+269,CUST-0269,Daniel Davis,Home Office,Denver,CO,West,USA,2023-02-18
+270,CUST-0270,Richard Johnson,Corporate,New York,NY,East,USA,2020-02-08
+271,CUST-0271,Betty Hernandez,Home Office,Los Angeles,CA,West,USA,2022-05-29
+272,CUST-0272,Christopher Wilson,Corporate,Denver,CO,West,USA,2020-08-23
+273,CUST-0273,David Garcia,Home Office,Los Angeles,CA,West,USA,2022-07-31
+274,CUST-0274,Susan Brown,Consumer,New York,NY,East,USA,2022-06-11
+275,CUST-0275,John Gonzalez,Corporate,Denver,CO,West,USA,2021-11-26
+276,CUST-0276,Matthew Garcia,Consumer,Atlanta,GA,South,USA,2022-11-11
+277,CUST-0277,Thomas Miller,Corporate,Minneapolis,MN,North,USA,2021-12-20
+278,CUST-0278,Patricia Jones,Corporate,Houston,TX,South,USA,2021-02-08
+279,CUST-0279,Robert Williams,Consumer,Miami,FL,South,USA,2023-07-10
+280,CUST-0280,Matthew Jackson,Home Office,Seattle,WA,West,USA,2022-07-08
+281,CUST-0281,David Jones,Corporate,Philadelphia,PA,East,USA,2020-05-19
+282,CUST-0282,Christopher Martinez,Corporate,Seattle,WA,West,USA,2023-04-26
+283,CUST-0283,Thomas Williams,Corporate,Detroit,MI,North,USA,2022-08-03
+284,CUST-0284,Mary Lopez,Corporate,Los Angeles,CA,West,USA,2020-06-06
+285,CUST-0285,Karen Taylor,Corporate,Minneapolis,MN,North,USA,2022-08-05
+286,CUST-0286,Sandra Jackson,Home Office,Detroit,MI,North,USA,2021-01-20
+287,CUST-0287,Jessica Taylor,Consumer,Philadelphia,PA,East,USA,2020-05-06
+288,CUST-0288,Margaret Hernandez,Home Office,Los Angeles,CA,West,USA,2020-06-21
+289,CUST-0289,Linda Anderson,Corporate,Houston,TX,South,USA,2022-12-09
+290,CUST-0290,Barbara Martinez,Corporate,Atlanta,GA,South,USA,2022-04-17
+291,CUST-0291,Karen Johnson,Home Office,Philadelphia,PA,East,USA,2023-08-18
+292,CUST-0292,David Brown,Home Office,New York,NY,East,USA,2023-10-21
+293,CUST-0293,William Martin,Consumer,Seattle,WA,West,USA,2021-11-13
+294,CUST-0294,Nancy Jones,Corporate,Minneapolis,MN,North,USA,2021-09-27
+295,CUST-0295,Karen Williams,Corporate,Los Angeles,CA,West,USA,2023-02-18
+296,CUST-0296,Margaret Hernandez,Consumer,Denver,CO,West,USA,2023-10-04
+297,CUST-0297,Nancy Wilson,Home Office,Minneapolis,MN,North,USA,2022-01-11
+298,CUST-0298,Elizabeth Garcia,Consumer,Detroit,MI,North,USA,2021-11-30
+299,CUST-0299,Linda Jones,Consumer,Los Angeles,CA,West,USA,2020-06-07
+300,CUST-0300,Thomas Moore,Home Office,New York,NY,East,USA,2022-12-14
+301,CUST-0301,David Martin,Consumer,Minneapolis,MN,North,USA,2023-05-08
+302,CUST-0302,Jennifer Garcia,Home Office,Los Angeles,CA,West,USA,2023-07-03
+303,CUST-0303,Joseph Johnson,Corporate,Miami,FL,South,USA,2022-01-16
+304,CUST-0304,Karen Martinez,Home Office,Atlanta,GA,South,USA,2022-07-08
+305,CUST-0305,Linda Martinez,Corporate,Miami,FL,South,USA,2021-02-01
+306,CUST-0306,Charles Anderson,Corporate,Philadelphia,PA,East,USA,2021-07-31
+307,CUST-0307,Thomas Wilson,Consumer,Denver,CO,West,USA,2021-02-12
+308,CUST-0308,Mary Thomas,Corporate,Atlanta,GA,South,USA,2023-02-09
+309,CUST-0309,Betty Taylor,Consumer,Minneapolis,MN,North,USA,2021-08-06
+310,CUST-0310,William Anderson,Home Office,Chicago,IL,North,USA,2020-10-28
+311,CUST-0311,Sandra Davis,Corporate,Los Angeles,CA,West,USA,2021-12-16
+312,CUST-0312,Mary Gonzalez,Home Office,Detroit,MI,North,USA,2022-02-04
+313,CUST-0313,John Lopez,Consumer,Atlanta,GA,South,USA,2020-02-27
+314,CUST-0314,Anthony Hernandez,Consumer,New York,NY,East,USA,2020-10-08
+315,CUST-0315,Sandra Thomas,Home Office,Detroit,MI,North,USA,2020-10-11
+316,CUST-0316,Karen Smith,Consumer,Seattle,WA,West,USA,2020-02-08
+317,CUST-0317,Anthony Jones,Home Office,New York,NY,East,USA,2024-01-29
+318,CUST-0318,Matthew Martinez,Consumer,Los Angeles,CA,West,USA,2021-09-08
+319,CUST-0319,Linda Wilson,Home Office,Chicago,IL,North,USA,2023-06-29
+320,CUST-0320,Patricia Thomas,Home Office,Los Angeles,CA,West,USA,2023-01-02
+321,CUST-0321,Thomas Jackson,Consumer,Minneapolis,MN,North,USA,2024-01-11
+322,CUST-0322,Susan Smith,Home Office,Atlanta,GA,South,USA,2021-12-23
+323,CUST-0323,Susan Garcia,Home Office,Miami,FL,South,USA,2023-09-30
+324,CUST-0324,Barbara Williams,Home Office,Minneapolis,MN,North,USA,2023-01-19
+325,CUST-0325,Betty Thomas,Consumer,Detroit,MI,North,USA,2023-07-25
+326,CUST-0326,William Smith,Corporate,Seattle,WA,West,USA,2020-05-18
+327,CUST-0327,Lisa Brown,Home Office,New York,NY,East,USA,2021-11-11
+328,CUST-0328,Barbara Moore,Corporate,Houston,TX,South,USA,2023-08-09
+329,CUST-0329,Joseph Thomas,Home Office,Miami,FL,South,USA,2021-01-08
+330,CUST-0330,Daniel Anderson,Consumer,Houston,TX,South,USA,2021-08-23
+331,CUST-0331,Margaret Miller,Consumer,Houston,TX,South,USA,2021-10-08
+332,CUST-0332,Richard Moore,Corporate,Philadelphia,PA,East,USA,2021-06-02
+333,CUST-0333,Michael Martinez,Corporate,Minneapolis,MN,North,USA,2020-04-07
+334,CUST-0334,Patricia Lopez,Corporate,Boston,MA,East,USA,2022-03-30
+335,CUST-0335,David Garcia,Corporate,Seattle,WA,West,USA,2023-11-18
+336,CUST-0336,Sandra Taylor,Corporate,Seattle,WA,West,USA,2020-06-18
+337,CUST-0337,Susan Martin,Consumer,Los Angeles,CA,West,USA,2023-01-22
+338,CUST-0338,Patricia Williams,Corporate,Boston,MA,East,USA,2023-09-15
+339,CUST-0339,Joseph Martin,Home Office,Boston,MA,East,USA,2022-05-22
+340,CUST-0340,Joseph Lopez,Corporate,Miami,FL,South,USA,2020-03-27
+341,CUST-0341,Susan Rodriguez,Home Office,Philadelphia,PA,East,USA,2020-04-27
+342,CUST-0342,Christopher Gonzalez,Corporate,Minneapolis,MN,North,USA,2022-11-16
+343,CUST-0343,Robert Martin,Home Office,Houston,TX,South,USA,2022-06-16
+344,CUST-0344,John Davis,Home Office,Chicago,IL,North,USA,2022-01-20
+345,CUST-0345,Charles Johnson,Home Office,Boston,MA,East,USA,2020-11-10
+346,CUST-0346,Barbara Anderson,Consumer,Seattle,WA,West,USA,2023-03-21
+347,CUST-0347,Barbara Gonzalez,Corporate,Miami,FL,South,USA,2023-08-23
+348,CUST-0348,Patricia Smith,Home Office,New York,NY,East,USA,2021-01-16
+349,CUST-0349,Richard Moore,Consumer,Denver,CO,West,USA,2021-06-20
+350,CUST-0350,Joseph Miller,Home Office,Philadelphia,PA,East,USA,2021-08-07
+351,CUST-0351,Patricia Jones,Consumer,Los Angeles,CA,West,USA,2022-07-14
+352,CUST-0352,Joseph Williams,Home Office,Miami,FL,South,USA,2021-10-16
+353,CUST-0353,John Moore,Home Office,Philadelphia,PA,East,USA,2021-08-17
+354,CUST-0354,Daniel Garcia,Corporate,New York,NY,East,USA,2022-11-07
+355,CUST-0355,Michael Jones,Consumer,Houston,TX,South,USA,2022-10-08
+356,CUST-0356,Sarah Jackson,Corporate,Detroit,MI,North,USA,2022-08-15
+357,CUST-0357,Mark Williams,Consumer,Miami,FL,South,USA,2021-09-25
+358,CUST-0358,Lisa Thomas,Home Office,Denver,CO,West,USA,2022-04-21
+359,CUST-0359,John Jones,Corporate,Denver,CO,West,USA,2023-08-08
+360,CUST-0360,Joseph Taylor,Corporate,Detroit,MI,North,USA,2020-09-19
+361,CUST-0361,Susan Taylor,Consumer,Houston,TX,South,USA,2020-09-11
+362,CUST-0362,Jennifer Garcia,Corporate,Atlanta,GA,South,USA,2023-12-23
+363,CUST-0363,Thomas Martinez,Consumer,Atlanta,GA,South,USA,2021-05-28
+364,CUST-0364,Sarah Rodriguez,Consumer,Miami,FL,South,USA,2023-07-04
+365,CUST-0365,Sarah Williams,Home Office,Philadelphia,PA,East,USA,2023-08-05
+366,CUST-0366,Charles Jones,Consumer,Miami,FL,South,USA,2023-09-11
+367,CUST-0367,Mary Smith,Consumer,Philadelphia,PA,East,USA,2020-04-03
+368,CUST-0368,Michael Jackson,Corporate,Philadelphia,PA,East,USA,2023-06-19
+369,CUST-0369,Mark Moore,Corporate,Detroit,MI,North,USA,2023-08-07
+370,CUST-0370,Linda Gonzalez,Corporate,Boston,MA,East,USA,2022-07-17
+371,CUST-0371,Mary Garcia,Corporate,Minneapolis,MN,North,USA,2022-05-01
+372,CUST-0372,Michael Hernandez,Home Office,Seattle,WA,West,USA,2020-10-21
+373,CUST-0373,David Lopez,Corporate,Philadelphia,PA,East,USA,2020-09-24
+374,CUST-0374,Sarah Brown,Corporate,Philadelphia,PA,East,USA,2021-05-10
+375,CUST-0375,William Anderson,Consumer,Los Angeles,CA,West,USA,2020-10-15
+376,CUST-0376,Elizabeth Gonzalez,Home Office,Chicago,IL,North,USA,2022-05-06
+377,CUST-0377,Anthony Hernandez,Home Office,Houston,TX,South,USA,2024-01-16
+378,CUST-0378,Matthew Garcia,Corporate,New York,NY,East,USA,2022-11-20
+379,CUST-0379,Mark Martinez,Corporate,Seattle,WA,West,USA,2020-02-17
+380,CUST-0380,Thomas Anderson,Consumer,Detroit,MI,North,USA,2021-03-16
+381,CUST-0381,Mary Martinez,Corporate,New York,NY,East,USA,2023-05-08
+382,CUST-0382,Sarah Smith,Consumer,Seattle,WA,West,USA,2022-06-01
+383,CUST-0383,Lisa Lopez,Corporate,Atlanta,GA,South,USA,2022-01-19
+384,CUST-0384,Mary Jackson,Home Office,Detroit,MI,North,USA,2021-02-02
+385,CUST-0385,Elizabeth Williams,Corporate,Philadelphia,PA,East,USA,2022-10-29
+386,CUST-0386,William Martin,Home Office,Denver,CO,West,USA,2023-06-05
+387,CUST-0387,Patricia Gonzalez,Corporate,Chicago,IL,North,USA,2021-11-25
+388,CUST-0388,Michael Martin,Home Office,New York,NY,East,USA,2022-04-02
+389,CUST-0389,Mary Jones,Home Office,Chicago,IL,North,USA,2021-11-13
+390,CUST-0390,Joseph Jones,Home Office,Denver,CO,West,USA,2022-11-21
+391,CUST-0391,Sandra Martin,Corporate,Atlanta,GA,South,USA,2020-11-28
+392,CUST-0392,Lisa Martinez,Home Office,Denver,CO,West,USA,2021-11-19
+393,CUST-0393,Charles Martinez,Corporate,Denver,CO,West,USA,2020-02-04
+394,CUST-0394,Nancy Brown,Corporate,Boston,MA,East,USA,2023-04-10
+395,CUST-0395,Betty Smith,Home Office,Philadelphia,PA,East,USA,2022-08-29
+396,CUST-0396,Margaret Jackson,Home Office,Philadelphia,PA,East,USA,2021-04-11
+397,CUST-0397,Jessica Garcia,Home Office,Minneapolis,MN,North,USA,2023-07-12
+398,CUST-0398,Anthony Davis,Consumer,Los Angeles,CA,West,USA,2023-03-18
+399,CUST-0399,James Anderson,Corporate,Chicago,IL,North,USA,2022-05-07
+400,CUST-0400,Daniel Miller,Corporate,Atlanta,GA,South,USA,2022-10-24
+401,CUST-0401,Lisa Johnson,Home Office,Denver,CO,West,USA,2020-10-09
+402,CUST-0402,David Thomas,Home Office,Miami,FL,South,USA,2022-02-10
+403,CUST-0403,Joseph Moore,Corporate,New York,NY,East,USA,2023-01-23
+404,CUST-0404,Matthew Rodriguez,Home Office,Philadelphia,PA,East,USA,2022-09-18
+405,CUST-0405,William Moore,Corporate,Houston,TX,South,USA,2021-04-05
+406,CUST-0406,Daniel Miller,Home Office,Boston,MA,East,USA,2023-12-14
+407,CUST-0407,Jessica Lopez,Home Office,Seattle,WA,West,USA,2024-01-17
+408,CUST-0408,Patricia Jackson,Home Office,Boston,MA,East,USA,2023-01-17
+409,CUST-0409,Anthony Lopez,Consumer,Seattle,WA,West,USA,2021-08-17
+410,CUST-0410,Daniel Williams,Corporate,Detroit,MI,North,USA,2022-06-24
+411,CUST-0411,Jessica Miller,Consumer,Philadelphia,PA,East,USA,2023-01-08
+412,CUST-0412,Daniel Rodriguez,Consumer,Philadelphia,PA,East,USA,2020-08-11
+413,CUST-0413,Mary Taylor,Consumer,Houston,TX,South,USA,2023-07-30
+414,CUST-0414,Patricia Wilson,Corporate,Houston,TX,South,USA,2024-01-09
+415,CUST-0415,Nancy Jones,Consumer,Los Angeles,CA,West,USA,2023-02-01
+416,CUST-0416,Christopher Thomas,Corporate,Atlanta,GA,South,USA,2023-08-25
+417,CUST-0417,David Martinez,Home Office,Atlanta,GA,South,USA,2020-05-01
+418,CUST-0418,Charles Davis,Home Office,Minneapolis,MN,North,USA,2024-01-20
+419,CUST-0419,Susan Garcia,Consumer,Chicago,IL,North,USA,2022-03-24
+420,CUST-0420,Sandra Martinez,Consumer,Los Angeles,CA,West,USA,2020-01-19
+421,CUST-0421,Karen Brown,Corporate,Philadelphia,PA,East,USA,2021-08-05
+422,CUST-0422,Sarah Taylor,Corporate,Denver,CO,West,USA,2020-10-01
+423,CUST-0423,Michael Brown,Corporate,Seattle,WA,West,USA,2020-11-28
+424,CUST-0424,William Garcia,Consumer,Denver,CO,West,USA,2021-11-21
+425,CUST-0425,Nancy Miller,Consumer,Philadelphia,PA,East,USA,2023-06-05
+426,CUST-0426,Thomas Hernandez,Consumer,Seattle,WA,West,USA,2022-03-31
+427,CUST-0427,Robert Thomas,Corporate,Chicago,IL,North,USA,2021-05-23
+428,CUST-0428,Richard Davis,Corporate,Detroit,MI,North,USA,2021-06-30
+429,CUST-0429,Charles Jackson,Consumer,Boston,MA,East,USA,2021-06-19
+430,CUST-0430,Linda Johnson,Home Office,Philadelphia,PA,East,USA,2020-08-30
+431,CUST-0431,Jennifer Gonzalez,Home Office,Seattle,WA,West,USA,2022-10-26
+432,CUST-0432,Patricia Martinez,Corporate,Philadelphia,PA,East,USA,2023-06-12
+433,CUST-0433,Robert Thomas,Consumer,Houston,TX,South,USA,2022-07-20
+434,CUST-0434,Daniel Moore,Corporate,Boston,MA,East,USA,2023-01-05
+435,CUST-0435,Nancy Martin,Consumer,Houston,TX,South,USA,2022-12-12
+436,CUST-0436,Daniel Lopez,Consumer,Denver,CO,West,USA,2023-03-01
+437,CUST-0437,Anthony Moore,Home Office,Chicago,IL,North,USA,2021-02-18
+438,CUST-0438,David Taylor,Corporate,Houston,TX,South,USA,2020-08-26
+439,CUST-0439,Charles Thomas,Consumer,Miami,FL,South,USA,2022-11-11
+440,CUST-0440,Joseph Jones,Home Office,Los Angeles,CA,West,USA,2022-04-30
+441,CUST-0441,Mary Moore,Corporate,Denver,CO,West,USA,2023-10-09
+442,CUST-0442,James Gonzalez,Corporate,Philadelphia,PA,East,USA,2020-01-07
+443,CUST-0443,John Johnson,Corporate,Miami,FL,South,USA,2021-12-06
+444,CUST-0444,Mary Williams,Corporate,Minneapolis,MN,North,USA,2020-03-05
+445,CUST-0445,Jennifer Jones,Home Office,Boston,MA,East,USA,2024-02-02
+446,CUST-0446,Mark Gonzalez,Corporate,Seattle,WA,West,USA,2022-02-12
+447,CUST-0447,Nancy Moore,Consumer,Los Angeles,CA,West,USA,2023-08-31
+448,CUST-0448,Jennifer Moore,Corporate,New York,NY,East,USA,2022-12-19
+449,CUST-0449,Linda Smith,Consumer,Miami,FL,South,USA,2021-09-03
+450,CUST-0450,Lisa Moore,Corporate,Denver,CO,West,USA,2022-12-25
+451,CUST-0451,Linda Anderson,Corporate,Los Angeles,CA,West,USA,2020-11-13
+452,CUST-0452,Sandra Brown,Consumer,New York,NY,East,USA,2023-09-14
+453,CUST-0453,Matthew Smith,Consumer,Denver,CO,West,USA,2021-02-26
+454,CUST-0454,Karen Johnson,Corporate,Chicago,IL,North,USA,2023-05-09
+455,CUST-0455,Lisa Johnson,Corporate,Chicago,IL,North,USA,2022-06-17
+456,CUST-0456,Michael Johnson,Consumer,Miami,FL,South,USA,2022-10-28
+457,CUST-0457,Anthony Jackson,Corporate,New York,NY,East,USA,2023-03-28
+458,CUST-0458,Elizabeth Jones,Home Office,New York,NY,East,USA,2022-12-03
+459,CUST-0459,Elizabeth Rodriguez,Consumer,Atlanta,GA,South,USA,2023-02-14
+460,CUST-0460,Nancy Wilson,Home Office,Miami,FL,South,USA,2022-10-12
+461,CUST-0461,Christopher Gonzalez,Home Office,Detroit,MI,North,USA,2021-10-14
+462,CUST-0462,Robert Martinez,Corporate,Seattle,WA,West,USA,2021-01-11
+463,CUST-0463,Betty Davis,Corporate,Los Angeles,CA,West,USA,2023-12-20
+464,CUST-0464,Sandra Johnson,Home Office,Atlanta,GA,South,USA,2022-04-25
+465,CUST-0465,Thomas Jones,Corporate,Denver,CO,West,USA,2021-05-12
+466,CUST-0466,David Williams,Corporate,New York,NY,East,USA,2022-01-29
+467,CUST-0467,Lisa Miller,Consumer,Minneapolis,MN,North,USA,2021-07-03
+468,CUST-0468,Karen Martin,Consumer,Denver,CO,West,USA,2020-05-29
+469,CUST-0469,Lisa Moore,Consumer,Miami,FL,South,USA,2022-09-08
+470,CUST-0470,Elizabeth Smith,Consumer,Atlanta,GA,South,USA,2021-01-24
+471,CUST-0471,Matthew Thomas,Consumer,Minneapolis,MN,North,USA,2023-11-25
+472,CUST-0472,Sandra Davis,Home Office,Atlanta,GA,South,USA,2021-10-20
+473,CUST-0473,Joseph Moore,Home Office,Boston,MA,East,USA,2022-01-05
+474,CUST-0474,Barbara Taylor,Corporate,Boston,MA,East,USA,2022-08-12
+475,CUST-0475,Jessica Hernandez,Consumer,Minneapolis,MN,North,USA,2022-01-29
+476,CUST-0476,Mary Jackson,Consumer,Boston,MA,East,USA,2020-10-25
+477,CUST-0477,Sarah Jackson,Home Office,Detroit,MI,North,USA,2024-01-14
+478,CUST-0478,Robert Miller,Corporate,Seattle,WA,West,USA,2021-04-16
+479,CUST-0479,Anthony Davis,Corporate,Denver,CO,West,USA,2023-02-01
+480,CUST-0480,Matthew Thomas,Home Office,Boston,MA,East,USA,2023-08-07
+481,CUST-0481,Jennifer Lopez,Consumer,Seattle,WA,West,USA,2020-10-13
+482,CUST-0482,Sandra Moore,Home Office,Los Angeles,CA,West,USA,2020-04-30
+483,CUST-0483,Anthony Johnson,Consumer,Chicago,IL,North,USA,2022-04-24
+484,CUST-0484,Linda Williams,Home Office,Miami,FL,South,USA,2020-11-05
+485,CUST-0485,Thomas Anderson,Corporate,Chicago,IL,North,USA,2020-05-03
+486,CUST-0486,Jessica Smith,Consumer,Denver,CO,West,USA,2022-12-25
+487,CUST-0487,James Taylor,Home Office,Los Angeles,CA,West,USA,2021-07-16
+488,CUST-0488,Thomas Wilson,Consumer,New York,NY,East,USA,2020-08-07
+489,CUST-0489,Robert Davis,Consumer,Minneapolis,MN,North,USA,2023-06-23
+490,CUST-0490,William Gonzalez,Consumer,Boston,MA,East,USA,2022-02-03
+491,CUST-0491,Charles Davis,Home Office,Seattle,WA,West,USA,2021-04-07
+492,CUST-0492,Anthony Williams,Home Office,Philadelphia,PA,East,USA,2023-08-23
+493,CUST-0493,Richard Gonzalez,Corporate,Chicago,IL,North,USA,2023-02-05
+494,CUST-0494,Christopher Smith,Home Office,Los Angeles,CA,West,USA,2020-12-16
+495,CUST-0495,Betty Wilson,Home Office,Detroit,MI,North,USA,2021-11-09
+496,CUST-0496,Sandra Johnson,Consumer,Minneapolis,MN,North,USA,2021-03-08
+497,CUST-0497,Mary Williams,Home Office,Seattle,WA,West,USA,2021-07-28
+498,CUST-0498,Sandra Hernandez,Consumer,Chicago,IL,North,USA,2021-02-28
+499,CUST-0499,Anthony Gonzalez,Consumer,Miami,FL,South,USA,2021-09-04
+500,CUST-0500,Linda Jackson,Corporate,Miami,FL,South,USA,2023-10-18
